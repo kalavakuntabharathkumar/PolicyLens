@@ -1,0 +1,162 @@
+[
+  {
+    "question": "How do I request annual leave?",
+    "expected_section": "Annual Leave"
+  },
+  {
+    "question": "When should I submit vacation?",
+    "expected_section": "Annual Leave"
+  },
+  {
+    "question": "Who approves leave?",
+    "expected_section": "Annual Leave"
+  },
+  {
+    "question": "What if I am sick?",
+    "expected_section": "Sick Leave"
+  },
+  {
+    "question": "When is a medical certificate needed?",
+    "expected_section": "Sick Leave"
+  },
+  {
+    "question": "How do new starters get training?",
+    "expected_section": "Onboarding"
+  },
+  {
+    "question": "Where is the onboarding checklist?",
+    "expected_section": "Onboarding"
+  },
+  {
+    "question": "Can I share my password?",
+    "expected_section": "Password and MFA"
+  },
+  {
+    "question": "Do I need MFA?",
+    "expected_section": "Password and MFA"
+  },
+  {
+    "question": "What should I do after credential exposure?",
+    "expected_section": "Password and MFA"
+  },
+  {
+    "question": "How do I protect my laptop?",
+    "expected_section": "Device Security"
+  },
+  {
+    "question": "What if my laptop is stolen?",
+    "expected_section": "Device Security"
+  },
+  {
+    "question": "Can I install my own software?",
+    "expected_section": "Device Security"
+  },
+  {
+    "question": "How do I get system access?",
+    "expected_section": "Access Requests"
+  },
+  {
+    "question": "Who approves an access request?",
+    "expected_section": "Access Requests"
+  },
+  {
+    "question": "What is least privilege?",
+    "expected_section": "Access Requests"
+  },
+  {
+    "question": "How early should I request leave?",
+    "expected_section": "Annual Leave"
+  },
+  {
+    "question": "Where can I see leave approval?",
+    "expected_section": "Annual Leave"
+  },
+  {
+    "question": "Who do I tell when ill?",
+    "expected_section": "Sick Leave"
+  },
+  {
+    "question": "How do I record illness absence?",
+    "expected_section": "Sick Leave"
+  },
+  {
+    "question": "What happens in the first week?",
+    "expected_section": "Onboarding"
+  },
+  {
+    "question": "Who arranges role training?",
+    "expected_section": "Onboarding"
+  },
+  {
+    "question": "Should company passwords be unique?",
+    "expected_section": "Password and MFA"
+  },
+  {
+    "question": "What authentication should be enabled?",
+    "expected_section": "Password and MFA"
+  },
+  {
+    "question": "What if my work device goes missing?",
+    "expected_section": "Device Security"
+  },
+  {
+    "question": "Can I turn off endpoint protection?",
+    "expected_section": "Device Security"
+  },
+  {
+    "question": "What details go in an access ticket?",
+    "expected_section": "Access Requests"
+  },
+  {
+    "question": "Does access depend on job role?",
+    "expected_section": "Access Requests"
+  },
+  {
+    "question": "Can a manager reject leave due to coverage?",
+    "expected_section": "Annual Leave"
+  },
+  {
+    "question": "How many days notice for leave?",
+    "expected_section": "Annual Leave"
+  },
+  {
+    "question": "When might a doctor note be requested?",
+    "expected_section": "Sick Leave"
+  },
+  {
+    "question": "Who sends the onboarding tasks?",
+    "expected_section": "Onboarding"
+  },
+  {
+    "question": "How should I report phishing or exposed credentials?",
+    "expected_section": "Password and MFA"
+  },
+  {
+    "question": "What screen lock is required?",
+    "expected_section": "Device Security"
+  },
+  {
+    "question": "Can I request access without a reason?",
+    "expected_section": "Access Requests"
+  },
+  {
+    "question": "What is the process for a new application?",
+    "expected_section": "Access Requests"
+  },
+  {
+    "question": "How do I get a company laptop secured?",
+    "expected_section": "Device Security"
+  },
+  {
+    "question": "Can I use one password everywhere?",
+    "expected_section": "Password and MFA"
+  },
+  {
+    "question": "How does my manager know my leave dates?",
+    "expected_section": "Annual Leave"
+  },
+  {
+    "question": "Who helps with new employee setup?",
+    "expected_section": "Onboarding"
+  }
+]
