@@ -24,4 +24,4 @@ python evaluation/evaluate.py
 - Headings define chunks so policy sections remain intact.
 - BM25 provides a predictable lexical baseline; dense similarity is blended in when Sentence Transformers is installed.
 - Gemini is instructed to answer only from retrieved excerpts and to decline unsupported questions.
-- ChromaDB is listed as an optional stack dependency for future persistence; this starter implementation keeps its index in memory for easy local review.
+- When ChromaDB and Sentence Transformers are available, section embeddings are upserted into an in-memory Chroma collection. The lexical BM25 path remains available without either package.

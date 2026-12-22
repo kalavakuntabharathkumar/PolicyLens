@@ -17,14 +17,27 @@ class HybridRetriever:
         self.avg_length = sum(self.lengths) / max(1, len(self.lengths))
         self._embedder = None
         self._vectors = None
+        self._chroma_collection = None
+        try:
+            import chromadb
+            client = chromadb.Client()
+            self._chroma_collection = client.get_or_create_collection("policylens_sections")
+        except Exception:
+            self._chroma_collection = None
         try:
             from sentence_transformers import SentenceTransformer
             import numpy as np
             self._embedder = SentenceTransformer("all-MiniLM-L6-v2")
-            self._vectors = self._embedder.encode(
-                [d["section"] + " " + d["text"] for d in documents],
-                normalize_embeddings=True
-            )
+            corpus = [d["section"] + " " + d["text"] for d in documents]
+            self._vectors = self._embedder.encode(corpus, normalize_embeddings=True)
+            if self._chroma_collection is not None and documents:
+                ids = [f"section-{i}" for i in range(len(documents))]
+                self._chroma_collection.upsert(
+                    ids=ids,
+                    documents=corpus,
+                    embeddings=self._vectors.tolist(),
+                    metadatas=[{"source":d["source"],"section":d["section"]} for d in documents]
+                )
         except Exception:
             pass
 
